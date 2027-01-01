@@ -218,7 +218,7 @@ The stats and streak cards are live widgets; the language card is generated from
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Suraim189/Suraim189/output/github-snake.svg" alt="A snake eating squares from Suraim Ahmad's contribution graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/Suraim189/Suraim189/output/profile-snake.svg" alt="A snake eating squares from Suraim Ahmad's contribution graph" width="100%" />
 </p>
 
 The activity graph shows the last 40 days; the snake is regenerated twice a day from contribution data by the [`snake.yml`](https://github.com/Suraim189/Suraim189/blob/main/.github/workflows/snake.yml) workflow.
