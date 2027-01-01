@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="512" viewBox="0 0 1200 512" role="img" aria-labelledby="title desc">
+<title id="title">AI Engineering Learning Journey</title>
+<desc id="desc">Four-stage AI engineering roadmap: Foundations and Retrieval Core applied in projects; Advanced RAG in progress; Agentic AI next.</desc>
+<defs><linearGradient id="bg-journey" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070C16"/><stop offset="0.52" stop-color="#0A1528"/><stop offset="1" stop-color="#070B14"/></linearGradient><radialGradient id="glowB-journey" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#3B82F6" stop-opacity="0.30"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient><radialGradient id="glowP-journey" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#8B5CF6" stop-opacity="0.26"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient><pattern id="grid-journey" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7AA2F7" stroke-opacity="0.05" stroke-width="1"/></pattern><clipPath id="clip-journey"><rect width="1200" height="512" rx="24"/></clipPath><linearGradient id="stroke-journey" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6EA8FE" stop-opacity="0.55"/><stop offset="0.5" stop-color="#2A3F63" stop-opacity="0.6"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0.55"/></linearGradient><linearGradient id="accent-journey" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6EA8FE"/><stop offset="1" stop-color="#A78BFA"/></linearGradient><linearGradient id="accentH-journey" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6EA8FE"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
+<g clip-path="url(#clip-journey)"><rect width="1200" height="512" fill="url(#bg-journey)"/><rect width="1200" height="512" fill="url(#grid-journey)"/><circle cx="1000" cy="20" r="380" fill="url(#glowB-journey)"/><circle cx="200" cy="540" r="350" fill="url(#glowP-journey)"/></g><rect x="1" y="1" width="1198" height="510" rx="23" fill="none" stroke="url(#stroke-journey)" stroke-width="2"/>
+<rect x="44" y="44" width="544" height="200" rx="18" fill="#0B172B" stroke="#223A5E" stroke-width="1.3"/>
+<rect x="45" y="68" width="3" height="152" rx="1.5" fill="#6EA8FE" opacity="0.85"/>
+<text x="74" y="90" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#6EA8FE" font-weight="700" letter-spacing="0.8">01</text>
+<text x="109" y="91" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#EEF4FD" font-weight="700" letter-spacing="-0.3">Foundations</text>
+<rect x="488.20000000000005" y="70" width="75.80000000000001" height="26" rx="13" fill="#12243F" stroke="#6EA8FE" stroke-width="1" stroke-opacity="0.8"/>
+<circle cx="501.20000000000005" cy="83" r="2.8" fill="#6EA8FE"/>
+<text x="509.20000000000005" y="87" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.6" fill="#6EA8FE" font-weight="700" letter-spacing="0.9">APPLIED</text>
+<line x1="72" y1="112" x2="560" y2="112" stroke="#1D3150" stroke-width="1"/>
+<text x="74" y="140" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.2" fill="#A9BBD4">RAG concepts, document ingestion and parsing</text>
+<text x="74" y="164" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.2" fill="#A9BBD4">(PDF, DOCX, CSV, Excel, JSON, SQL), chunking</text>
+<text x="74" y="188" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.2" fill="#A9BBD4">and embeddings.</text>
+<circle cx="78" cy="222" r="2.6" fill="#6EA8FE" opacity="0.8"/>
+<text x="88" y="226" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.6" fill="#7B92B2">Evidence  ·  Agentic_AI notebooks</text>
+<rect x="612" y="44" width="544" height="200" rx="18" fill="#0B172B" stroke="#223A5E" stroke-width="1.3"/>
+<rect x="613" y="68" width="3" height="152" rx="1.5" fill="#6EA8FE" opacity="0.85"/>
+<text x="642" y="90" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#6EA8FE" font-weight="700" letter-spacing="0.8">02</text>
+<text x="677" y="91" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#EEF4FD" font-weight="700" letter-spacing="-0.3">Retrieval Core</text>
+<rect x="1056.2" y="70" width="75.80000000000001" height="26" rx="13" fill="#12243F" stroke="#6EA8FE" stroke-width="1" stroke-opacity="0.8"/>
+<circle cx="1069.2" cy="83" r="2.8" fill="#6EA8FE"/>
+<text x="1077.2" y="87" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.6" fill="#6EA8FE" font-weight="700" letter-spacing="0.9">APPLIED</text>
+<line x1="640" y1="112" x2="1128" y2="112" stroke="#1D3150" stroke-width="1"/>
+<text x="642" y="140" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.2" fill="#A9BBD4">Vector stores (ChromaDB, FAISS, Pinecone,</text>
+<text x="642" y="164" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.2" fill="#A9BBD4">DataStax), dense + BM25 hybrid retrieval,</text>
+<text x="642" y="188" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.2" fill="#A9BBD4">citation-grounded generation.</text>
+<circle cx="646" cy="222" r="2.6" fill="#6EA8FE" opacity="0.8"/>
+<text x="656" y="226" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.6" fill="#7B92B2">Evidence  ·  Organizational Knowledge Intelligence System</text>
+<rect x="44" y="268" width="544" height="200" rx="18" fill="#0B172B" stroke="#223A5E" stroke-width="1.3"/>
+<rect x="45" y="292" width="3" height="152" rx="1.5" fill="#A78BFA" opacity="0.85"/>
+<text x="74" y="314" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#A78BFA" font-weight="700" letter-spacing="0.8">03</text>
+<text x="109" y="315" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#EEF4FD" font-weight="700" letter-spacing="-0.3">Advanced RAG</text>
+<rect x="458.6" y="294" width="105.4" height="26" rx="13" fill="#1E1C3D" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.55"/>
+<circle cx="471.6" cy="307" r="2.8" fill="#A78BFA"/>
+<text x="479.6" y="311" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.6" fill="#A78BFA" font-weight="700" letter-spacing="0.9">IN PROGRESS</text>
+<line x1="72" y1="336" x2="560" y2="336" stroke="#1D3150" stroke-width="1"/>
+<text x="74" y="364" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.2" fill="#A9BBD4">Query reformulation and RAG evaluation are</text>
+<text x="74" y="388" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.2" fill="#A9BBD4">implemented in O-KIS. Currently learning</text>
+<text x="74" y="412" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.2" fill="#A9BBD4">re-ranking, query enhancement and multimodal RAG.</text>
+<circle cx="78" cy="446" r="2.6" fill="#A78BFA" opacity="0.8"/>
+<text x="88" y="450" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.6" fill="#7B92B2">Next  ·  re-ranking  ·  multimodal RAG</text>
+<rect x="612" y="268" width="544" height="200" rx="18" fill="#0B172B" stroke="#223A5E" stroke-width="1.3"/>
+<rect x="613" y="292" width="3" height="152" rx="1.5" fill="#7C63D8" opacity="0.85"/>
+<text x="642" y="314" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#8E7BE0" font-weight="700" letter-spacing="0.8">04</text>
+<text x="677" y="315" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="23" fill="#EEF4FD" font-weight="700" letter-spacing="-0.3">Agentic AI</text>
+<rect x="1078.4" y="294" width="53.6" height="26" rx="13" fill="#0C172B" stroke="#7C63D8" stroke-width="1" stroke-opacity="0.55"/>
+<circle cx="1091.4" cy="307" r="2.8" fill="#7C63D8"/>
+<text x="1099.4" y="311" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.6" fill="#B6A5F8" font-weight="700" letter-spacing="0.9">NEXT</text>
+<line x1="640" y1="336" x2="1128" y2="336" stroke="#1D3150" stroke-width="1"/>
+<text x="642" y="364" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.2" fill="#A9BBD4">AI agents, tool use and agentic workflows —</text>
+<text x="642" y="388" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.2" fill="#A9BBD4">the layer that comes after retrieval quality</text>
+<text x="642" y="412" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14.2" fill="#A9BBD4">and reliable grounding.</text>
+<circle cx="646" cy="446" r="2.6" fill="#7C63D8" opacity="0.8"/>
+<text x="656" y="450" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.6" fill="#7B92B2">Next  ·  AI agents  ·  agentic workflows</text>
+</svg>

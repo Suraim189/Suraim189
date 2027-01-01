@@ -2,8 +2,8 @@ name: Generate Snake
 
 on:
   schedule:
-    - cron: "0 */12 * * *"   # har 12 ghante baad
-  workflow_dispatch:          # manually run karne ke liye
+    - cron: "0 */12 * * *"       # refresh twice a day
+  workflow_dispatch:
   push:
     branches:
       - main
@@ -11,18 +11,21 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-snake
+  cancel-in-progress: true
+
 jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate snake SVGs
+      - name: Generate snake SVG (profile palette)
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=%23A78BFA&color_dots=%231B2A45,%23233C6B,%232F5CB5,%234F84EA,%237AA2F7
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
