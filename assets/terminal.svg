@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="382" viewBox="0 0 920 382" role="img" aria-labelledby="termTitle termDesc">
 <title id="termTitle">Terminal snapshot — Suraim189</title>
-<desc id="termDesc">Terminal-style card: Suraim Ahmad, Software Engineering undergraduate at NTU, focused on software development, AI engineering and DSA; stack C++, C#, Python, SQL, .NET, WinForms and RAG; 7 public repos, 208 contributions; currently building CampusConnect and exploring advanced RAG and AI agents.</desc>
+<desc id="termDesc">Terminal-style card: Suraim Ahmad, Software Engineering undergraduate at NTU, focused on software development, AI engineering and DSA; stack C++, C#, Python, SQL, .NET, WinForms and RAG; 7 public repos, 211 contributions; currently building CampusConnect and exploring advanced RAG and AI agents.</desc>
 <defs>
 <clipPath id="win"><rect width="920" height="382" rx="16"/></clipPath>
 <linearGradient id="termBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07101E"/><stop offset="1" stop-color="#0A1528"/></linearGradient>
@@ -20,7 +20,7 @@
 <text x="30" y="192.0" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan fill="#A78BFA">$ </tspan><tspan fill="#85B6FF">cat stack.txt</tspan></text>
 <text x="30" y="217.5" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan fill="#A78BFA">→ </tspan><tspan fill="#E6EEFA">C++ · C# · Python · SQL · .NET · WinForms · RAG</tspan></text>
 <text x="30" y="243.0" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan fill="#A78BFA">$ </tspan><tspan fill="#85B6FF">profile --stats</tspan></text>
-<text x="30" y="268.5" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan fill="#A78BFA">→ </tspan><tspan fill="#E6EEFA">7 public repos · 208 contributions · 1 PR</tspan></text>
+<text x="30" y="268.5" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan fill="#A78BFA">→ </tspan><tspan fill="#E6EEFA">7 public repos · 211 contributions · 1 PR</tspan></text>
 <text x="30" y="294.0" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan fill="#A78BFA">$ </tspan><tspan fill="#85B6FF">cat now.txt</tspan></text>
 <text x="30" y="319.5" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan fill="#A78BFA">→ </tspan><tspan fill="#E6EEFA">Building CampusConnect · Exploring advanced RAG &amp; AI agents</tspan></text>
 <text x="30" y="345.0" font-size="15" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" fill="#A78BFA">$ </text>
